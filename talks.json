@@ -1,0 +1,44 @@
+[
+  {
+    "title": "The Future of JavaScript Frameworks",
+    "speakers": ["Jane Doe"],
+    "categories": ["JavaScript", "Web Development", "Frontend"],
+    "duration": 60,
+    "description": "A deep dive into the latest trends in JavaScript frameworks, comparing and contrasting the most popular options."
+  },
+  {
+    "title": "Building Scalable APIs with Node.js",
+    "speakers": ["John Smith", "Peter Jones"],
+    "categories": ["Node.js", "API", "Backend"],
+    "duration": 60,
+    "description": "Learn how to design and build RESTful APIs that can handle high traffic and scale with your application."
+  },
+  {
+    "title": "CSS Grid and Flexbox: A Modern Approach to Layout",
+    "speakers": ["Sarah Lee"],
+    "categories": ["CSS", "Frontend", "Web Design"],
+    "duration": 60,
+    "description": "Master the modern CSS layout techniques of Grid and Flexbox to create complex and responsive designs with ease."
+  },
+  {
+    "title": "Introduction to Machine Learning with Python",
+    "speakers": ["David Chen"],
+    "categories": ["Python", "Machine Learning", "Data Science"],
+    "duration": 60,
+    "description": "A beginner-friendly introduction to the world of machine learning using Python and popular libraries like Scikit-learn."
+  },
+  {
+    "title": "DevOps for Dummies",
+    "speakers": ["Maria Garcia", "Wei Zhang"],
+    "categories": ["DevOps", "CI/CD", "Cloud"],
+    "duration": 60,
+    "description": "An overview of DevOps principles and practices, including continuous integration, continuous delivery, and infrastructure as code."
+  },
+  {
+    "title": "The Art of a Good UI",
+    "speakers": ["Chris Williams"],
+    "categories": ["UI", "UX", "Web Design"],
+    "duration": 60,
+    "description": "This talk will teach you the art of a good user interface and how to build an application that is easy to use and intuitive."
+  }
+]
